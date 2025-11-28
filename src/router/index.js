@@ -10,11 +10,26 @@ const routes = [
   {
     path: '/about',
     name: 'about',
-    // route level code-splitting
-    // this generates a separate chunk (about.[hash].js) for this route
-    // which is lazy-loaded when the route is visited.
-    component: () => import(/* webpackChunkName: "about" */ '../views/AboutView.vue')
+    component: () => import('../views/AboutView.vue')
+  },
+  {
+    path: '/employees',
+    name: 'employees',
+    component: () => import('../views/employee.vue')
+  },
+ {
+    path: '/emp_edit',
+    name: 'emp_edit',
+    component: () => import('../views/employee_edit.vue')
+  },
+   {
+    path: '/add_emp',
+    name: 'add_emp',
+    component: () => import('../views/add_employee.vue')
   }
+
+
+
 ]
 
 const router = createRouter({
@@ -22,4 +37,4 @@ const router = createRouter({
   routes
 })
 
-export default router
+export default router;
